@@ -1,4 +1,4 @@
-# From-Scratch Neural Network for Cat Image Reconstruction
+#  Neural Network for Cat Image Classification
 
 ## Project Overview
 
